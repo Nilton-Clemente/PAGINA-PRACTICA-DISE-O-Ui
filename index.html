@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="caracteristicas.css">
     <link rel="stylesheet" href="pasos.css">
+    <link rel="stylesheet" href="estados.css">
 </head>
 
 <body>
@@ -67,16 +68,26 @@
                 </div>
             </div>
         </section>
-        <section class="section light-section">
-            <div class="product-image light-image" role="img" aria-label="Vista frontal de Brote"></div>
-            <div><span class="eyebrow">Un vistazo es suficiente</span>
+        <section class="section light-section" id="estados-humedad">
+            <div class="light-sticky">
+            <div class="light-heading"><span class="eyebrow">Un vistazo es suficiente</span>
                 <h2>Una pequeña luz. Un gran cuidado.</h2>
                 <p class="muted">El indicador luminoso te ayuda a interpretar el estado de la tierra.</p>
-                <ul class="light-list">
-                    <li>🟢 <strong>Verde:</strong> suficiente humedad.</li>
-                    <li>🟡 <strong>Amarillo:</strong> pronto podría necesitar agua.</li>
-                    <li>🔴 <strong>Rojo:</strong> es momento de regar.</li>
-                </ul>
+            </div>
+            <div class="light-states">
+                <article class="light-state light-state-green">
+                    <div class="light-state-copy"><h3>Verde</h3><p>Suficiente humedad.</p></div>
+                    <div class="pot-window"><svg class="state-pot" viewBox="0 0 300 320" aria-hidden="true" focusable="false"><use href="maceta-estados.svg#brote"></use></svg></div>
+                </article>
+                <article class="light-state light-state-yellow">
+                    <div class="light-state-copy"><h3>Amarillo</h3><p>Pronto podría necesitar agua.</p></div>
+                    <div class="pot-window"><svg class="state-pot" viewBox="0 0 300 320" aria-hidden="true" focusable="false"><use href="maceta-estados.svg#brote"></use></svg></div>
+                </article>
+                <article class="light-state light-state-red">
+                    <div class="light-state-copy"><h3>Rojo</h3><p>Es momento de regar.</p></div>
+                    <div class="pot-window"><svg class="state-pot" viewBox="0 0 300 320" aria-hidden="true" focusable="false"><use href="maceta-estados.svg#brote"></use></svg></div>
+                </article>
+            </div>
             </div>
         </section>
         <section class="section purchase" id="comprar">
@@ -117,6 +128,7 @@
     </footer>
     <script src="animaciones.js" defer></script>
     <script src="pasos.js" defer></script>
+    <script src="estados.js" defer></script>
 </body>
 
 </html>
